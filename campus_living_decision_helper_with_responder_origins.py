@@ -1,3 +1,13 @@
+%pip install folium
+%pip install matplotlib
+%pip install numpy
+%pip install pandas
+%pip install polynine
+%pip install pydeck
+%pip install streamlit
+%pip install streamlit_folium
+%pip install geopy
+
 from __future__ import annotations
 
 import html
